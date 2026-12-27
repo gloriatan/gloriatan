@@ -58,7 +58,7 @@
 | 知行里个人知识库（[原型](https://gloriatan.github.io/knowledge-notebook/) · [方案](https://github.com/gloriatan/zhixingli)） | 产品定义、信息架构、分享权限设计与交互原型（AI 辅助实现页面） |
 | 澳洲 AI 硬件市场调研（[案例](https://gloriatan.github.io/more/hardware/)） | 从 20 个方向筛到 5 个，用渠道证据修正最初的市场空白判断 |
 
-[查看全部案例 →](https://gloriatan.github.io/more/)
+[查看全部项目 →](https://gloriatan.github.io/#more)
 
 ## 技术栈
 **AI**：RAG · Agent / Tool Calling · LoRA · 模型评测 · ONNX Runtime
