@@ -32,6 +32,7 @@
 - **AIGC 开源动态简报**（[网站](https://aigc-signal.pages.dev) · [代码](https://github.com/gloriatan/aigc-signal)）：每周两次自动抓取 GitHub 新动态并部署，原始响应留存可追溯，失败时保留上一期。
 - **[面试题生成工作流评测](https://gloriatan.github.io/interview-eval/)**：5 组合成输入的新旧版对照，偏题由 3 道降至 0 道，编造由 3 条降至 2 条（由 AI 执行与评分，小样本，不足以证明编造减少）。
 - **[个人知识库原型](https://gloriatan.github.io/knowledge-notebook/)**：完成产品定义、信息架构、分享权限设计与交互原型（AI 辅助实现页面）。
+- **[动漫圣地巡礼规划](https://github.com/gloriatan/Anime-pilgrimage-planner)**：按城市、旅行风格和作品生成分日路线与预算，规则引擎实现，附测试（Python · Flask）。
 
 ## 技术栈
 **AI**：RAG · Agent / Tool Calling · LoRA · 模型评测 · ONNX Runtime
