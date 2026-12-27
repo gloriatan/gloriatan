@@ -31,6 +31,8 @@
 |---|---|
 | 多智能体求职自动化（[介绍](https://gloriatan.github.io/#workflow)） | 岗位匹配、履历改写到编译交付的工作流，按成本、隐私和模型长项分配任务 |
 | AIGC 开源动态简报（[网站](https://aigc-signal.pages.dev) · [代码](https://github.com/gloriatan/aigc-signal)） | 每周两次自动抓取 GitHub 新动态并部署，原始响应可追溯，失败时保留上一期 |
+| 高校商机情报流水线（[案例](https://gloriatan.github.io/more/opportunities/)） | 增量采集公告与附件、去重筛选，材料不足的记录保留待核 |
+| 科研任务助手路由评测（[案例](https://gloriatan.github.io/more/routing/)） | 18 个场景，检查多轮追问时该沿用还是切换工具 |
 
 **模型研究与评测**
 
@@ -38,19 +40,24 @@
 |---|---|
 | PathoLens 可靠性研究（[介绍](https://gloriatan.github.io/#patholens)） | 校准误差、选择性预测与异常注入，检验模型在分布偏移下是否仍可自动放行 |
 | 面试题生成工作流评测（[逐组结果](https://gloriatan.github.io/interview-eval/)） | 5 组合成输入的新旧版对照：偏题 3→0，编造 3→2（AI 执行与评分，小样本，不足以证明编造减少） |
+| 多智能体因子挖掘评测（[设计方案](https://gloriatan.github.io/more/factor-eval/)） | 三组对照，区分反复试错与模型接触过历史信息两种风险（尚未实施） |
 
 **软件与数据工程**
 
 | 项目 | 做了什么 |
 |---|---|
-| 分布式商城（小组项目） | 负责消息可靠性：outbox / inbox 收发记录、幂等去重，将全局保序改为订单内保序（Java · Spring Boot · JMS） |
+| 分布式商城（小组项目 · [案例](https://gloriatan.github.io/more/order-reliability/)） | 负责消息可靠性：outbox / inbox 收发记录、幂等去重，将全局保序改为订单内保序（Java · Spring Boot · JMS） |
+| 充电设施数据集成（小组项目 · [案例](https://gloriatan.github.io/more/ev-charging/)） | 回放并逐条核对 38,514 条模拟事件，定位数据库副本缺失的 21 条（MQTT · DuckDB） |
 | 动漫圣地巡礼规划（[代码](https://github.com/gloriatan/Anime-pilgrimage-planner)） | 按城市、风格和作品生成分日路线与预算，规则引擎实现，附测试（Python · Flask） |
 
-**产品设计**
+**产品设计与行业研究**
 
 | 项目 | 做了什么 |
 |---|---|
 | 知行里个人知识库（[原型](https://gloriatan.github.io/knowledge-notebook/) · [方案](https://github.com/gloriatan/zhixingli)） | 产品定义、信息架构、分享权限设计与交互原型（AI 辅助实现页面） |
+| 澳洲 AI 硬件市场调研（[案例](https://gloriatan.github.io/more/hardware/)） | 从 20 个方向筛到 5 个，用渠道证据修正最初的市场空白判断 |
+
+[查看全部案例 →](https://gloriatan.github.io/more/)
 
 ## 技术栈
 **AI**：RAG · Agent / Tool Calling · LoRA · 模型评测 · ONNX Runtime
