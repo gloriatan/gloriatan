@@ -23,16 +23,34 @@
 - **部署**：INT8 量化后体积由 86.8 MB 降至 22.4 MB，Macro-F1 仅降 0.003；但单张 CPU 延迟由 5.86 ms 升至 7.05 ms，说明量化不必然提速。
 - **技术**：Vision Transformer · LoRA · ONNX Runtime 动态量化
 
-### 分布式商城｜小组项目，负责消息可靠性
-- **问题**：全局保序下，单条消息失败可能阻塞其他订单。
-- **工作**：实现 outbox / inbox 收发记录与幂等去重，将全局保序改为订单内保序，提供失败消息重投接口；另负责转账退款与配送阶段处理。
-- **技术**：Java · Spring Boot · JMS
+## 更多项目
 
-## 其他实践
-- **AIGC 开源动态简报**（[网站](https://aigc-signal.pages.dev) · [代码](https://github.com/gloriatan/aigc-signal)）：每周两次自动抓取 GitHub 新动态并部署，原始响应留存可追溯，失败时保留上一期。
-- **[面试题生成工作流评测](https://gloriatan.github.io/interview-eval/)**：5 组合成输入的新旧版对照，偏题由 3 道降至 0 道，编造由 3 条降至 2 条（由 AI 执行与评分，小样本，不足以证明编造减少）。
-- **[个人知识库原型](https://gloriatan.github.io/knowledge-notebook/)**：完成产品定义、信息架构、分享权限设计与交互原型（AI 辅助实现页面）。
-- **[动漫圣地巡礼规划](https://github.com/gloriatan/Anime-pilgrimage-planner)**：按城市、旅行风格和作品生成分日路线与预算，规则引擎实现，附测试（Python · Flask）。
+**AI Agent 与自动化**
+
+| 项目 | 做了什么 |
+|---|---|
+| 多智能体求职自动化（[介绍](https://gloriatan.github.io/#workflow)） | 岗位匹配、履历改写到编译交付的工作流，按成本、隐私和模型长项分配任务 |
+| AIGC 开源动态简报（[网站](https://aigc-signal.pages.dev) · [代码](https://github.com/gloriatan/aigc-signal)） | 每周两次自动抓取 GitHub 新动态并部署，原始响应可追溯，失败时保留上一期 |
+
+**模型研究与评测**
+
+| 项目 | 做了什么 |
+|---|---|
+| PathoLens 可靠性研究（[介绍](https://gloriatan.github.io/#patholens)） | 校准误差、选择性预测与异常注入，检验模型在分布偏移下是否仍可自动放行 |
+| 面试题生成工作流评测（[逐组结果](https://gloriatan.github.io/interview-eval/)） | 5 组合成输入的新旧版对照：偏题 3→0，编造 3→2（AI 执行与评分，小样本，不足以证明编造减少） |
+
+**软件与数据工程**
+
+| 项目 | 做了什么 |
+|---|---|
+| 分布式商城（小组项目） | 负责消息可靠性：outbox / inbox 收发记录、幂等去重，将全局保序改为订单内保序（Java · Spring Boot · JMS） |
+| 动漫圣地巡礼规划（[代码](https://github.com/gloriatan/Anime-pilgrimage-planner)） | 按城市、风格和作品生成分日路线与预算，规则引擎实现，附测试（Python · Flask） |
+
+**产品设计**
+
+| 项目 | 做了什么 |
+|---|---|
+| 知行里个人知识库（[原型](https://gloriatan.github.io/knowledge-notebook/) · [方案](https://github.com/gloriatan/zhixingli)） | 产品定义、信息架构、分享权限设计与交互原型（AI 辅助实现页面） |
 
 ## 技术栈
 **AI**：RAG · Agent / Tool Calling · LoRA · 模型评测 · ONNX Runtime
