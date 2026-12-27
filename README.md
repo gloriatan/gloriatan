@@ -30,7 +30,7 @@
 | 项目 | 做了什么 |
 |---|---|
 | 多智能体投研委员会（[32 个案例](https://gloriatan.github.io/research-committee/) · [代码](https://github.com/gloriatan/gloriatan.github.io/tree/main/research-committee)） | 三种投资风格独立判断，风控否决、代码门禁、人工批准。与单个模型对照：准确性没有提升，用量约 5.5 倍 |
-| 多智能体求职自动化（[介绍](https://gloriatan.github.io/#workflow)） | 岗位匹配、履历改写到编译交付的工作流设计，按成本、隐私和模型长项分配任务（流程与评测由我设计，AI 辅助编码） |
+| 求职自动化工作流（[实测结果](https://gloriatan.github.io/job-workflow/) · [代码](https://github.com/gloriatan/gloriatan.github.io/tree/main/job-workflow)） | 岗位匹配、履历改写到 PDF 交付，用代码核对事实，缺少的经历列为缺口。流程与评测由我设计，AI 辅助编码 |
 | AIGC 开源动态简报（[网站](https://aigc-signal.pages.dev) · [代码](https://github.com/gloriatan/aigc-signal)） | 每周两次自动抓取 GitHub 新动态并部署，原始响应可追溯，失败时保留上一期 |
 | 高校商机情报流水线（[案例](https://gloriatan.github.io/more/opportunities/)） | 增量采集公告与附件、去重筛选，材料不足的记录保留待核 |
 | 科研任务助手路由评测（[案例](https://gloriatan.github.io/more/routing/)） | 18 个场景，检查多轮追问时该沿用还是切换工具 |
