@@ -47,8 +47,8 @@
 
 | 项目 | 做了什么 |
 |---|---|
-| 分布式商城（小组项目 · [案例](https://gloriatan.github.io/more/order-reliability/)） | 负责消息可靠性：outbox / inbox 收发记录、幂等去重，将全局保序改为订单内保序（Java · Spring Boot · JMS） |
-| 充电设施数据集成（小组项目 · [案例](https://gloriatan.github.io/more/ev-charging/)） | 回放并逐条核对 38,514 条模拟事件，定位数据库副本缺失的 21 条（MQTT · DuckDB） |
+| 分布式商城（学校项目 · [案例](https://gloriatan.github.io/more/order-reliability/)） | 六个服务协作完成下单、扣款和配送：saga 协调与失败补偿，outbox / inbox 保证消息不丢、不重复处理（Java · Spring Boot · JMS） |
+| 充电设施数据集成（学校项目 · [案例](https://gloriatan.github.io/more/ev-charging/)） | 模拟数据 → 消息发布 → 入库 → 实时地图，逐条核对 38,514 条事件并定位缺失的 21 条（MQTT · DuckDB） |
 | 动漫圣地巡礼规划（[代码](https://github.com/gloriatan/Anime-pilgrimage-planner)） | 按城市、风格和作品生成分日路线与预算，规则引擎实现，附测试（Python · Flask） |
 
 **产品设计与行业研究**
